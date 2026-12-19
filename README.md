@@ -69,9 +69,10 @@ Notes, experiments, and essays that don't fit anywhere else drift to rest at **[
 
 | repo | what it is | built with |
 | :--- | :--- | :--- |
+| [yi-go](https://github.com/Lazarus-coder/yi-go) | A Go league for agents. [Bring your own model](https://github.com/Lazarus-coder/yi-go/blob/main/examples/chat/README.md#responses-api), play both colors, then verify the replay. | Go · JavaScript |
+| [echo-assistant](https://github.com/Lazarus-coder/echo-assistant) | A personal Mac agent with local memory and reminders. [Run from source](https://github.com/Lazarus-coder/echo-assistant/blob/main/README.md#run-from-source) with Ollama or a hosted model. | Node.js · Swift |
+| [rsi-loop](https://github.com/Lazarus-coder/rsi-loop) | An [agent skill](https://github.com/Lazarus-coder/rsi-loop/blob/main/SKILL.md) for testing revisions against fixed criteria, keeping improvements and rolling back regressions. | Markdown · Python |
 | [margin-reader](https://github.com/Lazarus-coder/margin-reader) | A discreet, offline desktop reader for Chinese TXT novels — compact workspace, quick covers, bookmarks, saved progress. | TypeScript · Electron |
-| [rsi-loop](https://github.com/Lazarus-coder/rsi-loop) | A recursive self-improvement meta-skill for agent workflows — propose → evaluate → keep/revert, with frozen evaluators and anti-cheat checks. | Node.js · LLM |
-| [echo-assistant](https://github.com/Lazarus-coder/echo-assistant) | A private assistant that runs on my own Mac — layered memory, explainable forgetting, proactive service, LAN-available. | Node.js · local-first |
 | [night-survivors-ts](https://github.com/Lazarus-coder/night-survivors-ts) | A Vampire-Survivors-like roguelite on a hand-built TypeScript engine, with a headless balance simulator. | TypeScript · Canvas |
 | [bazi-ziwei-deep-report](https://github.com/Lazarus-coder/bazi-ziwei-deep-report) | A Chinese-metaphysics report engine — dual charting engines, true-solar-time correction, cross-validation → 22–30 page A4 PDF. | Node.js · Agent Skill |
 | [zhongze-prototype](https://github.com/Lazarus-coder/zhongze-prototype) | An anonymous group-decision social prototype — weighted voting, opinion clustering, k-anonymous slices. | Node.js |
